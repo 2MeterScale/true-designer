@@ -18,7 +18,7 @@
 
 | # | Rule (checkable) | Source |
 |---|---|---|
-| W1 | Headlines and labels are specific and plain, front-load the key words, start without puns or teasers. The headline names the thing (what it is, and where or when if that is the point). A witty line may sit beside it; leave the plain headline when the brief wants intrigue and the references do the same. | NN/g Microcontent [P]; blind test 2026-11: raters chose the poster whose title said what and where over the witty one |
+| W1 | Headlines and labels are specific and plain, front-load the key words, start without puns or teasers. The headline names the thing (what it is, and where or when if that is the point). A witty line may sit beside it; leave the plain headline when the brief wants intrigue and the references do the same. | NN/g Microcontent [P]; a small blind test: raters chose the poster whose title said what and where over the witty one |
 | W2 | One sentence carries one idea. When a sentence needs several commas to be clear, split it. | 公用文作成の考え方 2022 (long sentences) [P] |
 | W3 | When the client or user supplies copy, use it verbatim. Anything you wrote is labelled as a candidate. | Professional practice; no external source. Kept because changing client copy is outside a designer's authority. |
 | W4 | Want: the person trusts that one action is one thing. Start by giving the same action the same name across a flow: the button, the confirmation and the later notice use one word (not Save, then Stored, then Done). Change it only when the meaning really changes. | frontend-design 1.1.1, copy guidance [P, practitioner]; Nielsen heuristic 4, consistency and standards [P] |
