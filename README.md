@@ -6,6 +6,8 @@ An agent skill (SKILL.md, the open Agent Skills format) for design work that peo
 
 Copy or symlink the `true-designer` folder into the skills directory of your harness. Keep the real files in one place and link to them.
 
+Tested in Claude Code. The other tools in this table read the same format; their paths were checked against each tool's docs, not run.
+
 | Harness | Project | User |
 |---|---|---|
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
@@ -37,7 +39,7 @@ The review step can use independent reviewers (sub-agents or fresh sessions), de
 Someone who asks an AI agent for a screen, web page, poster, slide, ad or dashboard, and wants the result to stop looking generic, cluttered or templated. It works in English and Japanese.
 
 **What do I need first, and what does it cost?**
-A tool that reads SKILL.md. Tested in Claude Code; other tools in the table are format-supported (paths checked against their docs). The skill is plain text with no scripts, but it does need a way to render HTML or the design to an image at real size (any headless browser); that is stated in its `compatibility` line. Independent reviewers (sub-agents) are optional. No paid service besides the agent tool you already use. MIT-licensed.
+A tool that reads SKILL.md, plus a way to render the design to an image at real size (a headless browser such as Playwright or Chrome, or another image renderer). Tested in Claude Code; other tools in the table are format-supported (paths checked against their docs). The skill is plain text with no scripts, but it does need a way to render HTML or the design to an image at real size (any headless browser); that is stated in its `compatibility` line. Independent reviewers (sub-agents) are optional. No paid service besides the agent tool you already use. MIT-licensed.
 
 **How is it different from nearby tools?**
 - pbakaus/impeccable ships a set of commands (`critique`, `audit`, `polish` and others) and a detector of 62 rules that runs without an LLM. true-designer ships text only: twelve decision files and a rubric in which every rule names its source.
@@ -61,6 +63,6 @@ MIT, see `LICENSE`. Third-party sources that were paraphrased are listed in `THI
 ### よくある質問
 
 - **誰のため?** AI に画面、Web ページ、ポスター、スライド、広告、ダッシュボードを作らせ、ありきたり、ごちゃごちゃ、テンプレっぽい出来を避けたい人。英語でも日本語でも使えます。
-- **要る物、お金は?** SKILL.md を読む道具。Claude Code で試しています。Install の表の他の道具は、形式は対応で、置き場は各道具の文書で確かめました（動かしてはいません）。文章だけでスクリプトはありませんが、HTML やデザインを実寸の画像にする手段（ヘッドレスブラウザなら何でも可）は要ります。使っているエージェント自体の料金のほかに、有料のサービスは出てきません。MIT ライセンス。
+- **要る物、お金は?** SKILL.md を読む道具と、デザインを実寸の画像にする手段（Playwright や Chrome などのヘッドレスブラウザ、ほかの画像の描き出し）。Claude Code で試しています。Install の表の他の道具は、形式は対応で、置き場は各道具の文書で確かめました（動かしてはいません）。文章だけでスクリプトはありませんが、HTML やデザインを実寸の画像にする手段（ヘッドレスブラウザなら何でも可）は要ります。使っているエージェント自体の料金のほかに、有料のサービスは出てきません。MIT ライセンス。
 - **似た物との違い:** pbakaus/impeccable は命令の一式と、LLM を使わない 62 の規則の検出器を持ちます。true-designer は文章だけで、十二の決めごとと、出どころを書いた採点表です。Leonxlnx/taste-skill は会社の Web サイト作りが対象で、Node 22 以上とブラウザが要ります。
 - **例:** 「ポスターを作って」と頼むと、依頼文、内容、コピーを書き、配置案を三つ比べ、実寸で描いて、採点表で確かめます。点は魅力ではなく規則への適合を測ります。
