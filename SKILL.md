@@ -58,6 +58,7 @@ Design is twelve decisions, not one. Each decision is an element with its own fi
 | `references/rubric.md` | Scoring in the review, and any review of someone else's design |
 | `references/ios-native.md` | The target is a native iOS or iPadOS app (Step 0, world and surfaces, SwiftUI tells, API crib) |
 | `references/sources.md` | You need the full citation behind a rule, or the meaning of a source mark |
+| `references/harnesses.md` | You need to render, start independent reviewers, or install the skill in a specific agent tool |
 
 ## Words used here
 
