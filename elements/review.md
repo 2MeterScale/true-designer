@@ -23,10 +23,10 @@ Fix, re-render, look again. Stop after three rounds or when a round finds nothin
 
 ## 2. Panel
 
-Run the panel when the Agent tool is available and the work matters. Show the render blind to the design-reviewer agents and read why each chose what it chose.
-- Audience proxies: `design-reviewer-senior`, `design-reviewer-color-vision`, `design-reviewer-parent-forties`, `design-reviewer-young-scroller`. In calibration against human raters these agreed with the humans most often.
-- Risk: `design-reviewer-malicious-tester`, always.
-- Diagnostics only: `design-reviewer-pro-designer`, `design-reviewer-client`, `design-reviewer-busy-professional`. Their preferences ran against the human raters' in calibration; use them to find craft and brief problems, not to predict appeal.
+Run the panel when you can start independent reviewers (sub-agents, or fresh sessions with no knowledge of your work) and the work matters. If you cannot, do the look and the score yourself and say the panel was skipped. Show each reviewer the render blind, with one persona line as its only instruction, and read why each chose what it chose. If you have agents named `design-reviewer-<persona>`, use them; otherwise give a plain reviewer the persona in one sentence (the persona is the part after the name below).
+- Audience proxies: senior (a person in their seventies with age-related vision changes), color-vision (a person with red-green color vision deficiency), parent-forties (a working parent in their forties who judges by practicality), young-scroller (a teenager or person around 20 who meets it while scrolling a phone). In calibration against human raters these agreed with the humans most often.
+- Risk: malicious-tester (an adversary who tries to break it: misreadings, misleading claims, deceptive patterns, legal exposure, abuse and edge cases), always.
+- Diagnostics only: pro-designer (an experienced graphic and UI designer), client (the business owner who commissioned it), busy-professional (a university-educated office worker in their thirties short on time). Their preferences ran against the human raters' in calibration; use them to find craft and brief problems, not to predict appeal.
 Calibration is small (two human raters, 24 judgments). Treat it as a lead, not a law.
 
 ## 3. Score

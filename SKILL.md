@@ -1,6 +1,10 @@
 ---
 name: true-designer
-description: Use when designing, restyling or reviewing anything people look at or tap - app screens, web pages, mockups, ads, posters, slides, thumbnails, dashboards, UI animation - in English or Japanese, when no visual references were given, when asked for something "premium", "clean" or "not AI-made", or when a result looks generic, cluttered, hard to read or templated.
+description: 'Use when designing, restyling or reviewing anything people look at or tap (app screens, web pages, mockups, ads, posters, slides, thumbnails, dashboards, UI animation), in English or Japanese, when no visual references were given, when asked for something "premium", "clean" or "not AI-made", or when a result looks generic, cluttered, hard to read or templated. デザインする、画面、LP、ポスター、スライド、広告、アイキャッチ、UI を作る、見直す時。「おしゃれに」「高級感」「AI っぽくない」、ありきたり、ごちゃごちゃ、読みにくい、テンプレっぽい時。'
+license: MIT
+compatibility: Plain text instructions. Needs a way to render HTML or the design to an image at real size (any headless browser). Independent reviewers (sub-agents) are optional; see references/harnesses.md.
+metadata:
+  language: en (body), en+ja (triggers)
 ---
 
 # True designer
@@ -9,7 +13,7 @@ Design quality is checkable. This skill gives a process grounded in design resea
 
 Why a process at all: without external input, generated ideas converge on each other (Doshi & Hauser 2024, Science Advances; Anderson et al. 2024, C&C). Early, diverse examples improve creative work (Kulkarni, Dow & Klemmer 2014), while a single example causes fixation on it (Jansson & Smith 1991). Designing several alternatives in parallel beats refining one (Dow et al. 2010, ACM TOCHI).
 
-**Precedence:** the brief and any material the client or user supplied come first. Platform guidelines for the target platform come next. This skill's defaults come last. For websites, `design-taste-frontend` adds web-specific structure.
+**Precedence:** the brief and any material the client or user supplied come first. Platform guidelines for the target platform come next. This skill's defaults come last. For websites, a web-design skill, if you have one installed, adds web-specific structure.
 
 ## The elements
 
@@ -54,6 +58,22 @@ Design is twelve decisions, not one. Each decision is an element with its own fi
 | `references/rubric.md` | Scoring in the review, and any review of someone else's design |
 | `references/ios-native.md` | The target is a native iOS or iPadOS app (Step 0, world and surfaces, SwiftUI tells, API crib) |
 | `references/sources.md` | You need the full citation behind a rule, or the meaning of a source mark |
+
+## Words used here
+
+| Word | Meaning |
+|---|---|
+| Element | One of twelve design decisions, with its own file in `elements/` |
+| Hand-over | The short written output of an element (a few lines in your reply or a scratch file) that the next element reads |
+| Render | Turn the design into an image at its real pixel size and look at that image |
+| Panel | A few independent reviewers who each see the render without your reasoning and say what they would pick and why |
+| Look pass, glance test, attack pass | Steps of the review in `elements/review.md` |
+| Placeholder list | Facts you invented to fill the layout (prices, dates, names) that the client must confirm |
+| 読点 | The Japanese comma 、. `elements/copy.md` sets rules for its use and for typed spaces in Japanese text |
+| [P] [S] [U] [D] [?] | Source marks on rules; defined at the top of `references/sources.md` |
+| Hard rule, default | Perception and platform facts are hard; the rest are starting defaults you may leave when the brief gives a reason |
+
+Tool-by-tool notes (rendering, reviewers, install locations): `references/harnesses.md`.
 
 ## Red flags
 

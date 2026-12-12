@@ -20,4 +20,4 @@
 |---|---|---|
 | B1 | Want: a look that belongs to the subject. Start by taking visual cues (materials, forms, vocabulary of marks) from the subject's own world, written as two or three named cues in the hand-over; leave it when the client's brand or the references already fix the look. For a native iOS or iPadOS target, also answer Step 0 in `references/ios-native.md`. | frontend-design 1.1.1, start from the subject [P, practitioner]; Ada Step 0 [P, practitioner] |
 
-**Precedence:** the brief and any material the client or user supplied come first. Platform guidelines for the target platform come next. This skill's defaults come last. For websites, `design-taste-frontend` adds web-specific structure.
+**Precedence:** the brief and any material the client or user supplied come first. Platform guidelines for the target platform come next. This skill's defaults come last. For websites, a web-design skill, if you have one installed, adds web-specific structure.
