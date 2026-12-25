@@ -2,19 +2,21 @@
 
 What the pages of this skill rest on. Two kinds: published works, listed below, and our own cases, listed first.
 
-## Our own cases (small; leads, not laws)
+## Our own cases
+
+Each of these is one case, not a study. They give leads, not laws; every "three readers of three" and every count of screens or shops in this skill comes from here.
 
 - **The dowdy page.** One client, one trade, one day. Phone screens of twelve admired shops beside ours, 24 screens against 12: words or a smaller photograph beside a photograph on 0 and 8 of them; bold 0 to 20 % of the letters and 100 %; three to seven letter sizes and eleven. After weight and sizes had been mended the client still called it dowdy; after the photograph got the width to itself, better, and then asked for more than plain white, though not for much. Swapping halves, with eight versions shown unmarked to six AI readers (not all of them free of project notes): four with trained eyes named the arrangement, two ordinary ones the brown clutter in the photographs.
 - **Colour.** 31 shops of one trade measured on the phone, up to ten screens each: colour outside the photographs, middle value 0.8 % of the page, 24 of 31 under 10 %; photographs, middle value 47 %.
 - **The unpainted house.** Three AI readers with an errand on a site without any look.
-- **The bakery.** An invented shop, one brief, eight openly licensed photographs, one model of middle size. Six front pages, three posters and two order books were made with the earlier version of this skill and with this one; all but one of them were shown unmarked to AI readers. The nine readers we called carried project notes about design and said so; what they praised is weighed lightly here, what they said against the new pages fully. Those called by the first makers carried none. From it: the peeping slice (four of five, then three of three), the loaf cut too close (two designers), the loud loaf (six of six), the note "for illustration only" (three of three), the word on the sieve (three), what makes a shop look real (three of three), the cold white, the repeated telephone and the one table (three of three each), the lump of facts on the poster (three of three), the disc and the large day (six of six and three of three), what a tidied tool loses (three of three), the dose taken too low and too high.
+- **The bakery.** An invented shop, one brief, eight openly licensed photographs, one model of middle size. Six front pages, three posters and two order books were made with the earlier version of this skill and with this one; all but one of them were shown unmarked to AI readers. The nine readers we called carried project notes about design and said so; what they praised is weighed lightly here, what they said against the new pages fully. Those called by the first makers carried none. From it: the peeping slice (four of five, then three of three), the loaf cut too close (two designers), the loud loaf (six of six), the note "for illustration only" (three of three), the word on the sieve (three), what makes a shop look real (three of three), the cold white, the repeated telephone and the one table (three of three each), the lump of facts on the poster (three of three), the disc and the large day (six of six and three of three), which letters were read on a sheet shown as small as it looks from 3 m (six readers), the Mincho on six front pages of six, the two rows of grounds in white, cream, brown and black, what a tidied tool loses (three of three), the dose taken too low and too high.
 - **What AI readers are worth.** Four tasks, two people, 24 judgments: the people chose what they could see and understand at a glance; AI readers weighing clever words and craft chose differently, and the points of an earlier rubric in this skill ran against the people's choice. The rubric is gone.
 
 ## What is known about first impressions
 
 - People judge the look of a page within about 50 ms, and that judgment holds (Lindgaard 2006). [S]
 - Simple pages that look like a good member of their kind please most (Tuch 2012). Pleasure falls steeply with high complexity; low and medium are liked about equally (Reinecke 2013). So taking away costs little with most people, and filling up costs a lot. [S, P]
-- Taste differs by age and place: people over 50 liked plain, colourless pages least; highly educated people, designers among them, like less colour and less on the page than others (Reinecke & Gajos 2014). For an older audience, let the pictures bring more colour.The best liked pages in that study had medium to high colourfulness, measured on the whole picture of the page with its photographs in it, and low to medium complexity. [P]
+- Taste differs by age and place: people over 50 liked plain, colourless pages least; highly educated people, designers among them, like less colour and less on the page than others (Reinecke & Gajos 2014). For an older audience, let the pictures bring more colour. The best liked pages in that study had medium to high colourfulness, measured on the whole picture of the page with its photographs in it, and low to medium complexity. [P]
 
 ## Marks
 
@@ -47,6 +49,8 @@ What the pages of this skill rest on. Two kinds: published works, listed below, 
 
 - Bringhurst, R. The Elements of Typographic Style, 4th ed. Hartley & Marks [S: webtypography.net]
 - Butterick, M. Practical Typography: https://practicaltypography.com/
+- 国土交通省 (2025). 公共交通機関の旅客施設に関する移動等円滑化整備ガイドライン 旅客施設編, 令和7年9月, pp. 99-100 (letter height by distance: 20 and 15 mm at 4 to 5 m, 9 and 7 mm at 1 to 2 m, called a minimum; the height is that of 「木」 and of E): https://www.mlit.go.jp/sogoseisaku/barrierfree/content/002028273.pdf [P]
+- U.S. Access Board. ADA Standards, table 703.5.5, visual character height (16 mm up to 1.83 m, then 3.2 mm more for every 305 mm; the height is that of a capital I, on signs hung at 1.0 to 1.8 m): https://www.access-board.gov/ada/chapter/ch07/ [P]
 - Dyson, M. C. (2004). How physical text layout affects reading from screen. Behaviour & IT 23(6):377-393. doi:10.1080/01449290410001715714
 - W3C. Requirements for Japanese Text Layout (JLReq): https://www.w3.org/TR/jlreq/ (based on JIS X 4051)
 - W3C. Requirements for Japanese Digital Text Layout, editor's draft: https://github.com/w3c/jlreq-d [D]

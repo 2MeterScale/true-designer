@@ -4,7 +4,7 @@ The aim is a line people read without noticing how it is set. Beside a strong pi
 
 ## Choosing
 
-Letters belong to the thing. Look at what it already has: the sign, the label, the stamp, the year it comes from. Then set *your* line in three or four families at real size under *your* picture, on one sheet, and choose there. A sample alphabet tells you nothing.
+Letters belong to the thing. Look at what it already has: the sign, the label, the stamp, the year it comes from. Then set *your* line in three or four families at real size under *your* picture, on one sheet, and choose there. Let one of them be a kind the trade does not use: six front pages made for one bakery all came out in a Mincho. A sample alphabet tells you nothing.
 
 One family is enough for most things, two are plenty, each with one job. Prices, labels, data and small text take the clearest one there is; in Japanese that is usually a gothic. A logotype is a picture: it may be anything, and stays as it was drawn.
 

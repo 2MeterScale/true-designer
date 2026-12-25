@@ -6,6 +6,8 @@ The skill says what to do, not which tool does it. Three things depend on where 
 
 **Strangers.** A reader is a stranger only when nothing of yours is in its context. Sub-agents often inherit the project's instructions and memory files, and then they already know what you hope to hear. Best is a session of its own in an empty folder with only the pictures in it (Claude Code: `claude -p --setting-sources project,local` there; whoever owns the machine has to be content with that). Otherwise an ordinary sub-agent: end its errand with the question which notes about good design it had been given, and count its praise for little. In both cases give it the person and the errand in a line or two, and let the file names say nothing (`lineup --blind` saves them as `A.png`, `B.png`). Ready-made reader agents called `design-reviewer-...` serve for the person, with the same question at the end.
 
+**What a trial costs.** Seven makers and readers took about 1.1 million tokens: in a project with long notes and many tools every fresh agent began at about 76,000 before it had seen anything (a clean session at about 22,000). Do it rarely, and small.
+
 **Everything else** is in the table. If a row says "not available", do the step yourself, in order, in the main thread.
 
 | Capability | Claude Code | Codex CLI | Gemini CLI | OpenCode | Cursor | Copilot / VS Code | Goose | Amp |

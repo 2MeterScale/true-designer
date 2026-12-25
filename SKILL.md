@@ -48,7 +48,7 @@ Look at the sheet, then write down:
 - what they leave out that you were about to put in;
 - the uniform of the trade: what most of them share. (Small bakeries: cream paper, a brush letter, brown.)
 
-Start from what you find good there. A maker who starts from a list of things to avoid runs to the opposite fault: one fled the cream paper and got a white as cold as an office.
+Start from what you find good there. A maker who starts from a list of things to avoid runs to the opposite fault.
 
 From now on your screen stands in the middle of that sheet whenever you look at it. Alone, everything looks fine. Each time ask: **what is on ours that is on none of theirs?** That is usually what is wrong.
 
@@ -58,9 +58,9 @@ Lay out what you really hold: every photograph, every number, every sentence. Pi
 
 The rest helps that one thing or goes to the next screen. Having a job is a reason to be on the page. It is not a reason to be on this screen. A front page is a row of such screens, each answering what a stranger asks next: what is this, is it for me, what does it cost, where and when, how do I get it.
 
-Look at the row as a row, five of your screens above five of the best (`--screens 5`). Pages fall asleep in the second half, where the tables stand one after another; readers call that "office paperwork". There, too, every screen has its one thing, and a picture between two answers wakes it up. What people come to check (days, hours, place, the way) stands together, once, in one small table. What only a few need (a class, a parcel service) gets a line and a link. The way on that most people use is on the first screen and comes back once, where the wish is strongest, usually after the prices; a telephone number on five screens of six was called pushy by three readers of three.
+Look at the row as a row, five of your screens above five of the best (`--screens 5`). Pages fall asleep in the second half, where the tables stand one after another; readers call that "office paperwork". There, too, every screen has its one thing, and a picture between two answers wakes it up. The way on that most people use is on the first screen and comes back once, where the wish is strongest, usually after the prices. On five screens of six it was pushy.
 
-**Whose is it?** Put a rival's name on the screen. If it still fits, you have made the uniform, however tidy. Wear as much of it as tells people what kind of place this is, then let one thing that only they have lead: the sentence no rival could say, the hand, the door, the one odd fact. It is often lying in the brief as a detail or an apology: "I work alone, so a chair takes me three weeks" says more than "made with care". Let people know first what it is about: an apology that opened a screen made two readers of three stop short.
+**Whose is it?** Put a rival's name on the screen. If it still fits, you have made the uniform, however tidy. Wear as much of it as tells people what kind of place this is, then let one thing that only they have lead: the sentence no rival could say, the hand, the door, the one odd fact. It is often lying in the brief as a detail or an apology: "I work alone, so a chair takes me three weeks" says more than "made with care".
 
 ### 3. Take away until it breaks, then put the last thing back
 
@@ -74,13 +74,13 @@ With five things left, every one of them is seen. Go over them one at a time, en
 
 How much colour, pattern, ornament or movement is not worth arguing about. Make the same screen five times, from none to clearly too much, changing that one thing only, and lay them in a row. Ten different designs only start the discussion again; five doses of one can be pointed at.
 
-Dose the area first, then the strength. For a colour or a pattern: none; one word or line; one band; half the screen; all of it. The last is there to be too much. If you like the last one, the row ended too early.
+Dose the area first, then the strength. For a colour, once you know which of their things it comes from (`references/pictures.md`): none; one word or line; one band; half the screen; all of it. The last is there to be too much. If you like the last one, the row ended too early.
 
 Then put the two middle ones into the line-up and choose there. One maker took the second quietest from the row alone and got the uniform again; another took the last and got a black slab. The right one still leaves the one thing first, and you would notice if it were gone. Hand over the row with your choice marked: how much is the client's to say as well.
 
 ### 5. Still dull? Split the cause
 
-Swap the halves: their picture in your frame, your picture in their frame, on one sheet with both originals. The half that stays dull wherever it goes is the one at fault. (Their pictures stay on your machine.) Then ask strangers what spoils it.
+Swap the halves: their picture in your frame, your picture in their frame, on one sheet with both originals. The half that stays dull wherever it goes is the one at fault. (Their pictures stay on your machine.) Then ask strangers what spoils it. They say why; when they and the client disagree, the client has the last word.
 
 ### 6. The floor
 
@@ -100,7 +100,7 @@ The page, and what lets somebody else judge it:
 1. the line-up: your screen among the best at the same size, one picture;
 2. the row of doses, your choice marked;
 3. what the strangers said, in their words, the worst first;
-4. what you moved to another screen or left out, and everything you made up (prices, names, dates) for the client to confirm.
+4. what you moved to another screen or left out, the photograph you still need from the client, and everything you made up (prices, names, dates) for them to confirm.
 
 "I looked and it is good" does not count. Everybody writes that.
 

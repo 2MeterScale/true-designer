@@ -16,7 +16,7 @@ For anything people walk through: a site, an app, an order, a kiosk. The bones c
 
 ## A front page
 
-It is a row of screens. The first makes you want; each next one answers the question that comes to a stranger's mind then, one answer to a screen, in the order the questions come. What people come back for (hours, telephone, the way there) can be reached from everywhere in one step.
+It is a row of screens. The first makes you want; each next one answers the question that comes to a stranger's mind then, one answer to a screen, in the order the questions come. What people come back for (hours, telephone, the way there) can be reached from everywhere in one step. What they come to check (days, hours, place, the way) stands together, once, in one small table; three readers of three gave such a table as a reason to go. What only a few need (a class, a parcel service) gets a line and a link.
 
 ## Keep one set of sizes
 

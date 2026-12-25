@@ -13,6 +13,7 @@ Whatever you invent to fill a place (a price, a name, an hour, a number) goes on
 - On a thing people pass by, the headline **names the thing**: what it is, and where or when. In a small test people chose the poster whose title said that over the witty one. A witty line may stand beside it.
 - On a screen that should make someone want, the picture and the sign often say what it is already. Then the line is free to say the one thing only they can say, in their voice. If picture and sign do not say it, a plain small line does: *Bread from one oven, Thursdays to Sundays.*
 - On a tool, the title is the name of the job or the answer itself.
+- A line needs what comes before it. An apology at the head of a screen made two readers of three stop short (one thought: sold out today?). The third heard the owner's own voice in it, better than anywhere else on the page. So show first what it is about.
 
 Say something that could not stand on a rival's page. "Crafted with care", "quality you can trust", 「こだわりの」「心を込めて」 stand on all of them.
 
