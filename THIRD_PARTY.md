@@ -1,20 +1,27 @@
-# Third-party sources
+# Other people's work
 
-This skill paraphrases the following works in its own words. No text is copied verbatim and none of their numeric values are adopted as rules.
+Ideas from the following works are used here in our own words. No text, code or picture of theirs is included, and none of their numbers is adopted as a rule. Research, standards and books are listed in `references/sources.md`.
 
 ## time-attack/ada-swiftui-design
 
-- Repository: https://github.com/time-attack/ada-swiftui-design
-- Commit: 8272dd9856b26a5a17e8bcc4950018f22c2f29dc
-- Licence: MIT. Copyright (c) 2026 Sina Matian
-- Used in: `references/ios-native.md` (Step 0, surface and colour grammar, controls, motion, tells list) and `elements/copy.md` (V1-V5, voice rules), plus the entry in `references/sources.md`.
-- How: paraphrased as practitioner guidance, labelled `[P, practitioner]` where used. Its type sizes, radii and scale numbers are listed in `ios-native.md` as "Not taken".
+- https://github.com/time-attack/ada-swiftui-design, commit 8272dd9856b26a5a17e8bcc4950018f22c2f29dc
+- MIT. Copyright (c) 2026 Sina Matian
+- Used in `references/ios-native.md` (step 0, surfaces and colour, controls, motion, tells) and in `references/words.md` (Voice). Its type sizes, radii and scale numbers are named in `ios-native.md` as "Not taken".
 
-## Anthropic frontend-design skill
+## Anthropic, frontend-design skill
 
-- Source: `frontend-design` v1.1.1 from the `claude-plugins-official` plugin marketplace (Anthropic).
-- Licence: Apache License 2.0 (the plugin ships a `LICENSE` file with the standard Apache-2.0 text, and `skills/frontend-design/LICENSE.txt`).
-- Used in: the list of AI-made-design tells, the idea of structure as information, avoiding needless kickers, and using the same name for the same action (see `references/sources.md`).
-- How: ideas paraphrased in this skill's own words. No files or text from it are included in this repository.
+- `frontend-design` v1.1.1, plugin marketplace `claude-plugins-official`
+- Apache License 2.0
+- Used in `references/ios-native.md` (tells), `references/use.md` (numbers, dividers and steps only where there is a sequence; one name for one action) and `references/type.md` (the small label above a heading).
 
-All other citations (research papers, standards, books) are references to published works and are listed in `references/sources.md`.
+## pbakaus/impeccable
+
+- https://github.com/pbakaus/impeccable, version 4.13.20
+- Apache License 2.0. Copyright 2025 Paul Bakaus
+- It sorts screens by what the visitor does there: persuade, operate, read, experience. The four kinds of screen in `SKILL.md` are a relative of that.
+
+## emilkowalski/skills
+
+- https://github.com/emilkowalski/skills, commit 82d613b20ae1ef6e8c1951232d8f8edabf784f95
+- MIT. Copyright (c) 2026 Emil Kowalski
+- The thought that what is done a hundred times a day should hardly move, in `references/motion.md`.

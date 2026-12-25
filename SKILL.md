@@ -1,96 +1,124 @@
 ---
 name: true-designer
-description: 'Use when designing, restyling or reviewing anything people look at or tap (app screens, web pages, mockups, ads, posters, slides, thumbnails, dashboards, UI animation), in English or Japanese, when no visual references were given, when asked for something "premium", "clean" or "not AI-made", or when a result looks generic, cluttered, hard to read or templated. デザインする、画面、LP、ポスター、スライド、広告、アイキャッチ、UI を作る、見直す時。「おしゃれに」「高級感」「AI っぽくない」、ありきたり、ごちゃごちゃ、読みにくい、テンプレっぽい時。'
+description: 'Use when designing, restyling or reviewing anything people look at or tap (web pages, app screens, mockups, ads, posters, slides, thumbnails, dashboards, forms, UI animation), in English or Japanese, when no visual references were given, when asked for something "premium", "clean", "smart" or "not AI-made", or when a result looks dull, dowdy, generic, crowded or templated although every check passes. デザインする、画面、ホームページ、LP、ポスター、スライド、広告、アイキャッチ、UI を作る、見直す時。「おしゃれに」「高級感」「AI っぽくない」、ダサい、野暮ったい、ありきたり、ごちゃごちゃ、読みにくい、テンプレっぽい時。'
 license: MIT
-compatibility: Plain text instructions. Needs a way to render HTML or the design to an image at real size (any headless browser). Independent reviewers (sub-agents) are optional; see references/harnesses.md.
+compatibility: Needs a way to turn the design into an image at real size (any headless browser) and to look at that image. scripts/look.py uses Python 3 and an installed Chromium-family browser, nothing else. Fresh sessions or sub-agents as readers are optional; see references/harnesses.md.
 metadata:
   language: en (body), en+ja (triggers)
 ---
 
 # True designer
 
-Design quality is checkable. This skill gives a process grounded in design research and a rubric grounded in standards, guidelines and canonical texts. Every rule in `elements/` names its source.
+A page is good when a stranger wants to go on, and finds what they came for. No list of rules can tell you whether it is. Looking can.
 
-Why a process at all: without external input, generated ideas converge on each other (Doshi & Hauser 2024, Science Advances; Anderson et al. 2024, C&C). Early, diverse examples improve creative work (Kulkarni, Dow & Klemmer 2014), while a single example causes fixation on it (Jansson & Smith 1991). Designing several alternatives in parallel beats refining one (Dow et al. 2010, ACM TOCHI).
+A client once called a page dowdy on which every number was right: sizes, contrast, spacing, edges. What mended it, within the hour, was looking. Twelve of the best pages of that kind went on one sheet with ours between them; one photograph got the whole screen; things were taken away three times. So look first, make, look again. Measuring comes last, and proves only that nothing is broken.
 
-**Precedence:** the brief and any material the client or user supplied come first. Platform guidelines for the target platform come next. This skill's defaults come last. For websites, a web-design skill, if you have one installed, adds web-specific structure.
+The brief and the client's own material come first, then the platform's rules, then this skill. Where your eyes disagree with this text, follow your eyes and say so.
 
-## The elements
+## Two questions before you draw
 
-Design is twelve decisions, not one. Each decision is an element with its own file in `elements/`: what it decides, what it needs, what it hands over, how to tell it is done, and its rules. Open the file when you reach the element. Write its hand-over (in your reply or a scratch file) before starting the next one.
+**One screen, or a whole house?** When people will walk from page to page (a site, an app, an order), settle what is in it and how one gets about before anything has a look: `references/house.md`.
 
-| # | Element | Decides | File |
-|---|---|---|---|
-| 1 | Brief | Who sees it, at what moment, and the one task | `elements/brief.md` |
-| 2 | Research | What the genre looks like and which parts its audience expects | `elements/research.md` |
-| 3 | Content | What is shown, at which level, and what is cut | `elements/content.md` |
-| 4 | Copy | Every word: headline, labels, conditions, 読点 | `elements/copy.md` |
-| 5 | Layout | Structure, grouping, hierarchy and spacing, chosen from three alternatives | `elements/layout.md` |
-| 6 | Typography | Families, the size set, English and Japanese setting | `elements/typography.md` |
-| 7 | Color | Color roles and the one accent | `elements/color.md` |
-| 8 | Imagery | Photos, illustration, icons, and what stands in when none exists | `elements/imagery.md` |
-| 9 | Interaction | Controls, states, feedback, loading, platform sizes | `elements/interaction.md` |
-| 10 | Accessibility | Contrast of every pair, color-only cues, targets | `elements/accessibility.md` |
-| 11 | Motion | What moves, why, how long, and its reduced-motion form | `elements/motion.md` |
-| 12 | Review | Whether the render does its task: look, panel, rubric score | `elements/review.md` |
+**What is this screen for?** Ask it for each screen; one site has several kinds, and they want opposite things.
 
-## Order
+| The screen | For example | Give it to | Always in view | Goes first |
+|---|---|---|---|---|
+| **makes you want** | a shop's front page, a landing page, an ad | one picture, or one sentence | whose it is, and the ways on, beginning with the one most people use | facts that can wait one screen |
+| **lets you do** | a form, a dashboard, an app, a kiosk | the answer or the next step | all that is needed to decide, so nobody has to leave the screen or remember | boxes, ornament, labels that repeat |
+| **is read** | an article, a guide, a contract | the text | where I am, the way back | whatever stands beside the column |
+| **is passed by** | a poster, a slide, a thumbnail | the name of the thing and one image | what, when, where, how much, readable from where they stand | to the foot, small, in one block: all that a passer-by cannot take in |
 
-1. Elements 1 to 5 run in that order. Each one needs the hand-over before it.
-2. Elements 6 to 9 start once a structure is chosen, in any order. Together with the spacing scale from layout they make one token set (rule U8 in `elements/interaction.md`): one spacing scale (alignment rule P2 in `elements/layout.md`), one type scale, color roles, radii. Use the target platform's numbers (`elements/interaction.md`, platform table).
-3. Build on those tokens and render at real size (how to render: `elements/review.md`).
-4. Element 10 runs on the built design, element 11 when anything moves, element 12 always and last.
-5. Every review finding names its element. Reopen that file, redo that hand-over, render again.
+## The work
 
-| Job | Elements |
+### 1. Stand beside the best
+
+Find the best of this kind: the three to twelve that others in the trade envy. Typical ones teach you to be typical. If the whole trade is poor, go next door: a bakery can learn from a perfume house, a form from a good bank. For a tool, take the ones professionals refuse to give up.
+
+Open them at the size people will meet yours (a phone is about 390 × 844), get their cookie and newsletter windows out of the way, and put their first screens on one sheet. The script does that; there is no need to read it:
+
+```
+python3 scripts/look.py lineup best.png https://one.example https://two.example      # their first screens on one sheet
+python3 scripts/look.py lineup now.png best-screens/*.png mine.html                   # yours among them: pages or pictures; --size 1024x768, --screens 5, --blind
+python3 scripts/look.py sheet photos.png photos/*                                     # everything you hold, with its sizes
+python3 scripts/look.py floor mine.html                                               # the measuring, last
+```
+
+Look at the sheet, then write down:
+- what each shows first, and how many things are on the screen;
+- what they leave out that you were about to put in;
+- the uniform of the trade: what most of them share. (Small bakeries: cream paper, a brush letter, brown.)
+
+Start from what you find good there. A maker who starts from a list of things to avoid runs to the opposite fault: one fled the cream paper and got a white as cold as an office.
+
+From now on your screen stands in the middle of that sheet whenever you look at it. Alone, everything looks fine. Each time ask: **what is on ours that is on none of theirs?** That is usually what is wrong.
+
+### 2. One thing
+
+Lay out what you really hold: every photograph, every number, every sentence. Pick the strongest and give it the screen. For most things people should want, it is a photograph; choosing, cutting and lighting it is most of the job: `references/pictures.md`.
+
+The rest helps that one thing or goes to the next screen. Having a job is a reason to be on the page. It is not a reason to be on this screen. A front page is a row of such screens, each answering what a stranger asks next: what is this, is it for me, what does it cost, where and when, how do I get it.
+
+Look at the row as a row, five of your screens above five of the best (`--screens 5`). Pages fall asleep in the second half, where the tables stand one after another; readers call that "office paperwork". There, too, every screen has its one thing, and a picture between two answers wakes it up. What people come to check (days, hours, place, the way) stands together, once, in one small table. What only a few need (a class, a parcel service) gets a line and a link. The way on that most people use is on the first screen and comes back once, where the wish is strongest, usually after the prices; a telephone number on five screens of six was called pushy by three readers of three.
+
+**Whose is it?** Put a rival's name on the screen. If it still fits, you have made the uniform, however tidy. Wear as much of it as tells people what kind of place this is, then let one thing that only they have lead: the sentence no rival could say, the hand, the door, the one odd fact. It is often lying in the brief as a detail or an apology: "I work alone, so a chair takes me three weeks" says more than "made with care". Let people know first what it is about: an apology that opened a screen made two readers of three stop short.
+
+### 3. Take away until it breaks, then put the last thing back
+
+Take one thing out, take a picture, lay it beside the picture before. Do it again. It has broken when a stranger could no longer say what this is or where to go; on a tool, when they would have to leave the screen to decide. Put back the last thing you took. First drafts usually have three rounds in them.
+
+A screen is loud by the number of things that call at once, not by the amount of colour in it.
+
+With five things left, every one of them is seen. Go over them one at a time, enlarged: the cut of the picture, the letters and where the line breaks (`references/type.md`), the words (`references/words.md`), one margin, one thickness of line.
+
+### 4. How much? Make doses
+
+How much colour, pattern, ornament or movement is not worth arguing about. Make the same screen five times, from none to clearly too much, changing that one thing only, and lay them in a row. Ten different designs only start the discussion again; five doses of one can be pointed at.
+
+Dose the area first, then the strength. For a colour or a pattern: none; one word or line; one band; half the screen; all of it. The last is there to be too much. If you like the last one, the row ended too early.
+
+Then put the two middle ones into the line-up and choose there. One maker took the second quietest from the row alone and got the uniform again; another took the last and got a black slab. The right one still leaves the one thing first, and you would notice if it were gone. Hand over the row with your choice marked: how much is the client's to say as well.
+
+### 5. Still dull? Split the cause
+
+Swap the halves: their picture in your frame, your picture in their frame, on one sheet with both originals. The half that stays dull wherever it goes is the one at fault. (Their pictures stay on your machine.) Then ask strangers what spoils it.
+
+### 6. The floor
+
+Now measure: contrast, sizes, targets, line breaks, Japanese setting, widths. `references/floor.md`, most of it done by `scripts/look.py floor`. It says what is broken. It never says that anything is good, so it gives no score.
+
+## Strangers
+
+A stranger has not read the brief, your notes or this skill, and is not told which screen is yours. In an agent tool that is a fresh session with nothing but the picture. One that shares your project's notes already knows the answer you hope for: ask it what it knew, and trust only what it says against you.
+
+Give them the picture at real size, someone to be, and an errand: "You are 34. It is Saturday. You need a cake for Monday." Or your screen mixed among good ones, unmarked. Ask what this is, what they would do next, which one they would go into, and what spoils it. Do not ask for marks out of ten. Write down their words as they come.
+
+Ask the kind of person it is for, and also someone who makes such things: on that dowdy page the first kind named the old brown photographs, the second kind named the arrangement, and both were right. An AI reader finds what spoils a page. It is poor at foretelling which of two pages people will like, so let a real person look whenever one can.
+
+## What you hand over
+
+The page, and what lets somebody else judge it:
+1. the line-up: your screen among the best at the same size, one picture;
+2. the row of doses, your choice marked;
+3. what the strangers said, in their words, the worst first;
+4. what you moved to another screen or left out, and everything you made up (prices, names, dates) for the client to confirm.
+
+"I looked and it is good" does not count. Everybody writes that.
+
+**In a hurry:** three of the best, one picture, one line, the ways on; take away twice; three doses; floor; line-up. The acts shrink, the line-up stays.
+
+**Reviewing someone else's:** say which kind of screen it is, put it in a line-up, name what is on it and on none of the best. Then make the one change that would help most and show before and after. One picture says more than twenty findings.
+
+## Open when you need it
+
+| File | For |
 |---|---|
-| Something people only look at (poster, flyer, slide, thumbnail, feed ad) | 1-8, 10, 12. From element 9 only the platform table |
-| Something people operate (app screen, web page, kiosk, form, dashboard) | 1-10, 12, and 11 when anything animates |
-| Animation for an existing design | 1, 11, 12 |
-| Review of someone else's design | 1 (write the brief the artifact implies), then 12, then each element a finding names |
-
-**Under time pressure** (the client's deadline is shorter than the full process needs) the brief, the content inventory, the look pass and the score stay whole; the panel may be skipped. Research may shrink to the client's material plus one outside example, and layout to two alternatives. Say so in your report.
-
-## Reference files
-
-| File | Read when |
-|---|---|
-| `references/rubric.md` | Scoring in the review, and any review of someone else's design |
-| `references/ios-native.md` | The target is a native iOS or iPadOS app (Step 0, world and surfaces, SwiftUI tells, API crib) |
-| `references/sources.md` | You need the full citation behind a rule, or the meaning of a source mark |
-| `references/harnesses.md` | You need to render, start independent reviewers, or install the skill in a specific agent tool |
-
-## Words used here
-
-| Word | Meaning |
-|---|---|
-| Element | One of twelve design decisions, with its own file in `elements/` |
-| Hand-over | The short written output of an element (a few lines in your reply or a scratch file) that the next element reads |
-| Render | Turn the design into an image at its real pixel size and look at that image |
-| Panel | A few independent reviewers who each see the render without your reasoning and say what they would pick and why |
-| Look pass, glance test, attack pass | Steps of the review in `elements/review.md` |
-| Placeholder list | Facts you invented to fill the layout (prices, dates, names) that the client must confirm |
-| 読点 | The Japanese comma 、. `elements/copy.md` sets rules for its use and for typed spaces in Japanese text |
-| [P] [S] [U] [D] [?] | Source marks on rules; defined at the top of `references/sources.md` |
-| Hard rule, default | Perception and platform facts are hard; the rest are starting defaults you may leave when the brief gives a reason |
-
-Tool-by-tool notes (rendering, reviewers, install locations): `references/harnesses.md`.
-
-## Red flags
-
-| Seeing this | Return to |
-|---|---|
-| A scene boxed at a fixed height between text blocks, on a native app whose domain has a place | Layout (`ios-native.md` N2, N3) |
-| Default `List`, cards with one shadow, or `.borderedProminent` carrying an app's main content | Brief, Layout (`ios-native.md` N14, N15) |
-| Choosing a palette or font before any reference is open | Research |
-| Showing data because it exists, not because the task needs it | Content |
-| Cutting an element that most genre references show | Content |
-| A large empty area whose only job is to look minimal | Layout |
-| One structure, refined, instead of three compared | Layout |
-| A grey placeholder box as the main visual | Imagery |
-| A clever headline that does not say what the thing is | Copy |
-| Rewriting copy the client supplied | Copy |
-| Typed spaces in Japanese text, in place of 、 or as spacing | Copy, Typography |
-| More than two typefaces, or two typefaces inside one line or paragraph | Typography |
-| No way to ask for help on a kiosk, form or checkout | Interaction |
-| "It rendered without errors" treated as a review | Review |
+| `references/pictures.md` | any screen with a photograph, and any that should have one; colour |
+| `references/house.md` | more than one screen |
+| `references/type.md` | setting English and Japanese |
+| `references/words.md` | headlines, labels, voice, 読点 |
+| `references/use.md` | forms, dashboards, apps, kiosks: controls, states, density, platform sizes |
+| `references/motion.md` | anything that moves |
+| `references/ios-native.md` | native iOS and iPadOS |
+| `references/floor.md` | the measuring at the end |
+| `references/harnesses.md` | only when you do not know how your agent tool starts a fresh reader or makes a picture of a page |
+| `references/sources.md` | where a number or claim comes from |

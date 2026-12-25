@@ -1,14 +1,16 @@
 # true-designer
 
-An agent skill (SKILL.md, the open Agent Skills format) for design work that people look at or tap: app screens, web pages, mockups, ads, posters, slides, thumbnails, dashboards, UI animation. It gives the agent a checkable process instead of taste-by-default, so results stop looking generic, cluttered or templated.
+An agent skill (SKILL.md, the open Agent Skills format) for anything people look at or tap: web pages, app screens, ads, posters, slides, thumbnails, dashboards, forms, UI animation. In English and Japanese.
+
+It teaches an agent to look before it measures. The earlier version was a set of sourced rules with a score. A page that passed every one of them was called dowdy by the client who had asked for it. What mended that page was looking: at the best of its kind on one sheet with ours in the middle, one picture given the whole screen, things taken away three times. That is now the skill. The measuring comes last and says only that nothing is broken.
 
 ## Install
 
-Copy or symlink the `true-designer` folder into the skills directory of your harness. Keep the real files in one place and link to them.
+Copy or symlink the `true-designer` folder into the skills directory of your agent tool. Keep the real files in one place and link to them.
 
 Tested in Claude Code. The other tools in this table read the same format; their paths were checked against each tool's docs, not run.
 
-| Harness | Project | User |
+| Tool | Project | User |
 |---|---|---|
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
 | Codex CLI | `.agents/skills/` | `~/.agents/skills/` |
@@ -16,53 +18,46 @@ Tested in Claude Code. The other tools in this table read the same format; their
 | OpenCode, Goose | `.agents/skills/` (also `.claude/skills/`) | `~/.agents/skills/` |
 | VS Code / Copilot | `.github/skills/` | `~/.copilot/skills/` |
 
-Example: `ln -s "$PWD" ~/.claude/skills/true-designer`. If your harness has no skills, add one line to its always-on file (AGENTS.md or equivalent): "for design work, read `true-designer/SKILL.md` first". Tool-by-tool differences (reviewers, rendering): `references/harnesses.md`. The agent loads the skill when a task matches the description in `SKILL.md`.
+Example: `ln -s "$PWD" ~/.claude/skills/true-designer`. If your tool has no skills, add one line to its always-on file (AGENTS.md or equivalent): "for design work, read `true-designer/SKILL.md` first".
 
-## Contents
+It needs a way to turn a page into a picture and an agent that can see pictures. The script uses Python 3 and a Chromium-family browser you already have; it installs nothing.
 
-- `SKILL.md`: the entry point and the process (brief, research, layout, look, copy, review).
-- `elements/`: twelve decision files (brief, research, content, layout, typography, color, imagery, interaction, motion, accessibility, copy, review). Each states what it decides, what it needs, what it hands over, how to tell it is done, and its rules, with sources.
-- `references/rubric.md`: a scoring rubric built from sourced rules.
-- `references/ios-native.md`: extra rules for native iOS and iPadOS (SwiftUI) work.
-- `references/sources.md`: the bibliography for every rule.
-- `references/harnesses.md`: how to do the capabilities named in the skill (reviewers, shell, rendering) in each agent harness.
+## What is in it
 
-## How it works
+- `SKILL.md`: the work. Two questions first (one screen or a whole house? what is this screen for?), then: stand beside the best, one thing, take away until it breaks, make doses, split the cause, the floor. And what to hand over so that somebody else can judge.
+- `references/`: `pictures.md` (the longest: choosing, cutting, light, colour, posters), `house.md` (more than one screen), `type.md` (English and Japanese setting), `words.md`, `use.md` (forms, dashboards, apps), `motion.md`, `ios-native.md`, `floor.md` (the measuring), `harnesses.md` (agent tools), `sources.md`.
+- `scripts/look.py`: puts the first screens of any pages on one sheet, yours among them, by name or blind; a contact sheet of photographs; and the measuring (contrast against the real pixels, sizes, targets, overflow, Japanese setting).
 
-Design is split into twelve decisions. For each one the agent opens its element file, writes a short hand-over, and moves on. Every rule names its source (standards, research, canonical texts) and is marked by strength: platform and perception facts are hard, the rest are defaults that you may leave when the brief gives a reason. A review pass scores the result against the rubric and compares it side by side with references. The score measures compliance with sourced rules, not appeal; treat it as a floor.
+## What it was tried on
 
-The review step can use independent reviewers (sub-agents or fresh sessions), described there as one-line personas. They are optional; the skill works without them.
+An invented bakery, one brief, eight openly licensed photographs of mixed quality, one mid-sized model as maker and as reader. Most readers had notes about good design in their context and said so. Their praise counts for little here; what they said against the new version counts in full.
 
-## Questions and answers
+- **Front page, the version before against this one, two tries each.** Both old pages gave the screen to the loudest photograph, with a dark slab and a bar of bold buttons under it. Both new ones took the better photograph and set nothing bold. Three readers, shown them unmarked among three real bakeries, put both new first screens above both old ones and called only the old ones cheap. A reader without any notes put one of the new ones first of six, the other five being real bakeries.
+- **Where the new version lost.** Too safe, asleep in the second half, the loaf cut too close. For the whole page one reader put an old one, its prices beside small pictures, above a new one. After the text had been mended, a further page got a line of its own and a better cut, and three readers of three still preferred the first new page: the paper had turned cold, the telephone number came back on five screens of six, an apology opened a screen. The text now says so; that last mend has not been tried.
+- **An order book for the shop.** All customers and all numbers fitted on one screen, against seven of nine before. Two of three readers would rather use it daily and all three found it pleasanter, but all three missed the count of who was left and the list of who had been served.
+- **A poster.** Six readers of six would rather go to the market on the new posters and called the old one a supermarket leaflet. All six also read the old one faster from a distance. That is still the weakest part.
 
-**Who is it for?**
-Someone who asks an AI agent for a screen, web page, poster, slide, ad or dashboard, and wants the result to stop looking generic, cluttered or templated. It works in English and Japanese.
+No person outside has judged these yet.
 
-**What do I need first, and what does it cost?**
-A tool that reads SKILL.md, plus a way to render the design to an image at real size (a headless browser such as Playwright or Chrome, or another image renderer). Tested in Claude Code; other tools in the table are format-supported (paths checked against their docs). The skill is plain text with no scripts, but it does need a way to render HTML or the design to an image at real size (any headless browser); that is stated in its `compatibility` line. Independent reviewers (sub-agents) are optional. No paid service besides the agent tool you already use. MIT-licensed.
+## Nearby tools
 
-**How is it different from nearby tools?**
-- pbakaus/impeccable ships a set of commands (`critique`, `audit`, `polish` and others) and a detector of 62 rules that runs without an LLM. true-designer ships text only: twelve decision files and a rubric in which every rule names its source.
-- Leonxlnx/taste-skill is written for building company websites, with scripts that need Node 22+ and a Chrome-family browser. true-designer is not limited to websites (posters, slides, ads, UI animation) and has no scripts.
-
-**What does a session look like?**
-You ask: "Design a poster." The agent writes a brief, a content list and the copy, compares three layout alternatives, builds on one set of tokens, renders the poster at its real size, and scores it against the rubric. The score measures compliance with sourced rules, not appeal; treat it as a floor.
+- pbakaus/impeccable (4.13.20) has 24 commands and a detector of 63 rules that runs without a model. It finds what is wrong with a page. true-designer spends its words on what comes before: the picture, the one thing, how much. They go together well.
+- Leonxlnx/taste-skill builds company websites, with scripts that need Node 22+ and a Chrome-family browser. true-designer is for any kind of screen or sheet and brings no look of its own.
 
 ## License
 
-MIT, see `LICENSE`. Third-party sources that were paraphrased are listed in `THIRD_PARTY.md`.
+MIT, see `LICENSE`. Other people's work that was paraphrased is listed in `THIRD_PARTY.md`.
 
 ## 日本語
 
-人が見る物、触る物（アプリ画面、Web、モック、広告、ポスター、スライド、サムネイル、ダッシュボード、UI の動き）をデザインする時のためのエージェント用スキル（Agent Skills 形式）です。「なんとなく」ではなく、確かめられる手順と、出どころのある規則で作らせます。
+人が見る物、触る物（Web、アプリの画面、広告、ポスター、スライド、サムネイル、管理画面、フォーム、UI の動き）をデザインする時の、エージェント用スキル（Agent Skills 形式）です。英語でも日本語でも使えます。
 
-導入: フォルダを、お使いの道具のスキルの置き場（Claude Code なら `~/.claude/skills/`、Codex なら `~/.agents/skills/` など）にコピーするか symlink します。
+**測る前に見る**ためのスキルです。前の版は、出どころのある規則と採点表でした。全部の規則を通った頁が、頼んだ人に「なんかダサい」と言われました。直したのは、見る事でした。同じ種類の一番良い頁を一枚に並べて、その真ん中に自分の頁を置く。写真一枚に画面を渡す。三度減らす。それを手順にしました。測るのは最後で、分かるのは「壊れていない」事だけです。
 
-仕組み: デザインを十二の決めに分け、決めごとに `elements/` のファイルを開いて、短い引き渡しを書いて進みます。規則は出どころを明記し、知覚とプラットフォームの事実だけを硬く、残りは「始めの既定」として、依頼に理由があれば外せます。最後に採点表と見比べで確かめます。点は規則への適合を測るもので、魅力は測りません。下限として使ってください。
+**導入:** フォルダを、お使いの道具のスキルの置き場（Claude Code なら `~/.claude/skills/`、Codex なら `~/.agents/skills/` など、上の表）にコピーするか symlink します。
 
-### よくある質問
+**要る物:** 頁を絵にする手段と、絵を見られるエージェント。同梱の台本は Python 3 と、入っている Chromium 系のブラウザだけで動きます。何も入れません。
 
-- **誰のため?** AI に画面、Web ページ、ポスター、スライド、広告、ダッシュボードを作らせ、ありきたり、ごちゃごちゃ、テンプレっぽい出来を避けたい人。英語でも日本語でも使えます。
-- **要る物、お金は?** SKILL.md を読む道具と、デザインを実寸の画像にする手段（Playwright や Chrome などのヘッドレスブラウザ、ほかの画像の描き出し）。Claude Code で試しています。Install の表の他の道具は、形式は対応で、置き場は各道具の文書で確かめました（動かしてはいません）。文章だけでスクリプトはありませんが、HTML やデザインを実寸の画像にする手段（ヘッドレスブラウザなら何でも可）は要ります。使っているエージェント自体の料金のほかに、有料のサービスは出てきません。MIT ライセンス。
-- **似た物との違い:** pbakaus/impeccable は命令の一式と、LLM を使わない 62 の規則の検出器を持ちます。true-designer は文章だけで、十二の決めごとと、出どころを書いた採点表です。Leonxlnx/taste-skill は会社の Web サイト作りが対象で、Node 22 以上とブラウザが要ります。
-- **例:** 「ポスターを作って」と頼むと、依頼文、内容、コピーを書き、配置案を三つ比べ、実寸で描いて、採点表で確かめます。点は魅力ではなく規則への適合を測ります。
+**中身:** `SKILL.md`（手順）、`references/`（写真、家の骨、文字、言葉、道具の画面、動き、iOS、床の測り）、`scripts/look.py`（良い頁と並べた一枚を作る、写真の一覧を作る、床を測る）。
+
+**試した事:** 作り話のパン屋で、前の版と比べました。入口の頁は、読み手の AI 三人が三人とも、新しい方の最初の画面を上に置きました。ただし三人の手元には良いデザインの覚え書きが在ったので、重くは見ていません。負けた所も在ります。初めの版は無難すぎて、後半が眠い。文を直して作った頁は、直す前の文で作った頁に、三人とも負けと言いました（紙の白が冷たい、電話番号が何度も出る、いきなり謝る）。訳は文に戻しましたが、それを試すのはまだです。ポスターは、遠くからの読み取りで、六人とも前の版の方が速いと言いました。人の目での評も、まだです。
